@@ -5,8 +5,6 @@
 
 ## Профілі
 * **GitHub:** https://github.com/zinenkovasyl
-* **LeetCode:** не реєструвався
-* **HackerRank:** не реєструвався
 
 ## Версії ПЗ
 * `Python 3.14.7`
